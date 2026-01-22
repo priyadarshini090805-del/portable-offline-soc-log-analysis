@@ -1,0 +1,9 @@
+[
+  {
+    "id": "T1110",
+    "technique": "Brute Force",
+    "action": "login_failed",
+    "min_severity": 3,
+    "description": "Multiple failed login attempts detected"
+  }
+]
